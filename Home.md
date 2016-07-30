@@ -45,3 +45,9 @@ int main(int ac, char* av[])
     "$(TargetDir)$(TargetFileName)"
 [[Images/3.png]]
 
+* If you want to run tests using Test explorer, you need to add plugin
+Tools->Extension and Updates->Install “Google TestRunner for Visual Studio 2015”
+[[Images/4.png]]
+
+
+### Using MS VS unit test framework to add stubs for dependencies
