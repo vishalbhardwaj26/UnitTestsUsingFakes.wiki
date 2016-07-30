@@ -1,6 +1,6 @@
-Welcome to the UnitTestsUsingFakes wiki!
+# Welcome to the UnitTestsUsingFakes wiki!
 
-# Using Google test and mock framework to unit test C++ libraries.
+## Using Google test and mock framework to unit test C++ libraries.
 
 ### Using Visual Studio 2015
 Source Code: https://github.com/vishalbhardwaj26/UnitTestsUsingFakes
@@ -50,4 +50,7 @@ Tools->Extension and Updates->Install “Google TestRunner for Visual Studio 201
 [[Images/4.png]]
 
 
-### Using MS VS unit test framework to add stubs for dependencies
+## Using MS VS unit test framework to add stubs for dependencies in C# applications
+
+* Add fake asmble for creating stubs
+[[Images/5.png]]
