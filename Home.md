@@ -53,4 +53,5 @@ Tools->Extension and Updates->Install “Google TestRunner for Visual Studio 201
 ## Using MS VS unit test framework to add stubs for dependencies in C# applications
 
 * Add fake asmble for creating stubs
+
 [[Images/5.png]]
